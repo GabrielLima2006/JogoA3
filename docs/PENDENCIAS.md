@@ -49,6 +49,8 @@ Pronto (`src/chapter1.py`, `tests/test_ship.py`; auditoria final em 12/11):
 - Menos repetição (pedido do Gabriel na v1.4): ladino (capuz roxo; modelo do capanga `c` e do pistoleiro `a`
   no navio) de 6 para 4 no navio, 1 por sala (só o pistoleiro). O capanga do Porão 1 virou gaivota e o das
   Vergas virou rato. Escudo continua 1 pirata (Porão 2) e 1 cavaleiro negro (Templo), nunca 2 na mesma sala.
+  Pirata de escudo (sprite `cavaleiro_escudo`, escudo roxo com cruz dourada) removido a pedido do Gabriel:
+  o único, do chão leste do Porão 2, virou rato. O cavaleiro negro do Templo (outro sprite) ficou.
   Teste `test_enemy_variety`: até 2 ladinos por sala no navio, até 1 escudo por sala, 3+ tipos por sala.
   Para a Arte, se quiser: pistoleiro com visual próprio (hoje usa o mesmo `ladino` do capanga).
 - Saves antigos: a ordem dos itens do Porão 2 mudou (fragmento `porao2:0`, carta 1 `porao2:1`).

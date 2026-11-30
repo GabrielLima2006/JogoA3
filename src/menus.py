@@ -361,7 +361,7 @@ def draw_protagonist(surf, key, x, foot_y, scale=2, t=0.0, facing=1):
 # ---------------------------------------------------------------------------
 INTRO_SLIDES = [
     "Reino de Aurel. Há dez anos, uma ilusão saiu de controle na academia de magia e um aprendiz foi banido.",
-    "Nyra, a aprendiz de chifres, ficou calada. Desde então vive escondida sob o capuz, vendendo truques "
+    "Nyra, a aprendiz de chifres, ficou calada. Desde então vive escondida, vendendo truques "
     "como se fosse uma feiticeira de verdade.",
     "Agora ela viaja na Gaivota Rubra, o navio da Capitã Maren, rumo à ilha de Velmora. No porto, gente some "
     "toda lua cheia.",

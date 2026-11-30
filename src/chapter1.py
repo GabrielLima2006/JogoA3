@@ -106,7 +106,7 @@ def room_porao2():
     g.put(53, 9, "a")                         # pistoleiro na prateleira: mira quem sobe no elevador
     g.put(4, 19, "B")
     g.put(16, 7, "g").put(46, 13, "f")       # rato na viga firme (não logo depois das tábuas); gaivota no chão leste
-    g.put(58, 19, "s").put(60, 19, "k").put(54, 19, "j")      # gosma + pirata de escudo no chão leste
+    g.put(58, 19, "g").put(60, 19, "k").put(54, 19, "j")      # gosma + rato no chão leste
     return g.rows()
 
 
@@ -349,7 +349,7 @@ DIALOGS = {
     },
     "amigo": {
         "first": [
-            "Nyra?! Dez anos e você ainda esconde esses chifres debaixo do capuz.",
+            "Nyra?! Dez anos e você ainda tenta esconder esses chifres.",
             "Sou eu, Caelum. Da academia, lembra? Viajo como passageiro, que nem você.",
             "Vi o Tico, o grumete, descer correndo pela escotilha. Os ratos lá embaixo estão... estranhos.",
             "Vai lá, feiticeira. Eu cuido do convés.",
@@ -415,7 +415,7 @@ ENDING_TRUE = [
     "Os desaparecidos voltam para a Gaivota Rubra, vivos. A Capitã Maren acorda.",
     "Com o diário da capitã, Aurel ouve a história inteira: Tico, Aldric e Selka foram enganados.",
     "E Nyra, pela primeira vez, conta a verdade sobre a academia. Caelum não estava sozinho na culpa.",
-    "Sem ilusões nem capuz, a feiticeira de chifres volta para casa.",
+    "Sem ilusões nem disfarces, a feiticeira de chifres volta para casa.",
     "FINAL VERDADEIRO",
 ]
 ENDING_NORMAL = [

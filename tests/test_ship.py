@@ -400,12 +400,12 @@ def test_enemy_variety():
         txt = "".join(d["rows"])
         if d["zone"] in ("interior", "convés", "porão") and txt.count("c") + txt.count("a") > 2:
             many.append(d["id"])
-        if txt.count("s") > 1:
-            many.append(d["id"] + " (escudo)")
+        if txt.count("s") > 1 or (d["zone"] in ("interior", "convés", "porão", "ilha") and "s" in txt):
+            many.append(d["id"] + " (escudo)")      # pirata de escudo saiu do jogo; só o cavaleiro negro
         kinds = {ch for ch in txt if ch in "gcjsatf"}
         if kinds and len(kinds) < 3:
             few.append(d["id"])
-    check("sem enxame do ladino (até 2 por sala no navio) nem do escudo (1 por sala)", not many, ", ".join(many))
+    check("sem enxame do ladino (até 2 por sala no navio) nem pirata de escudo (só cavaleiro negro, 1 por sala)", not many, ", ".join(many))
     check("salas com inimigos misturam 3 tipos ou mais", not few, ", ".join(few))
 
 
